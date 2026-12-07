@@ -1,4 +1,4 @@
-// Related Concept: [04_Scales](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/04_Scales.md)
+// Related Concept: [04_Scales](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/04_Transforms/04_Scales.md)
 export module transforms_scales;
 
 import matrices_basics;

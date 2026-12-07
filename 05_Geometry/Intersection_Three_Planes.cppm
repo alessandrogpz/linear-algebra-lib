@@ -1,4 +1,4 @@
-// Related Concept: [08_Intersection_Three_Planes](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/08_Intersection_Three_Planes.md)
+// Related Concept: [08_Intersection_Three_Planes](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/05_Geometry/08_Intersection_Three_Planes.md)
 export module geometry_intersection_three_planes;
 
 import std;

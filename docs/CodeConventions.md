@@ -15,7 +15,7 @@ C++23, with C++20 modules and `import std;` — see [The standard library](#the-
 One module per concept note. A module interface unit (`.cppm`) has this shape:
 
 ```cpp
-// Related Concept: [04_Planes](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/04_Planes.md)
+// Related Concept: [04_Planes](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/05_Geometry/04_Planes.md)
 export module geometry_planes;
 
 import std;

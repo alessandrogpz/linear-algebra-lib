@@ -1,4 +1,4 @@
-// Related Concept: [04_Matrix_Inversion](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/04_Matrix_Inversion.md)
+// Related Concept: [04_Matrix_Inversion](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/03_Matrices/04_Matrix_Inversion.md)
 export module matrices_inversion;
 
 import std;

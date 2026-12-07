@@ -1,4 +1,4 @@
-// Related Concept: [02_Dot_Product](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/02_Vectors/02_Dot_Product.md)
+// Related Concept: [02_Dot_Product](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/02_Vectors/02_Dot_Product.md)
 export module vectors_dot_product;
 
 import std;

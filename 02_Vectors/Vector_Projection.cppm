@@ -1,4 +1,4 @@
-// Related Concept: [06_Vector_Projection](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/02_Vectors/06_Vector_Projection.md)
+// Related Concept: [06_Vector_Projection](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/02_Vectors/06_Vector_Projection.md)
 export module vectors_projection;
 
 import vectors_basics;

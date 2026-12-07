@@ -1,4 +1,4 @@
-// Related Concept: [07_Intersection_Line_and_Plane](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/07_Intersection_Line_and_Plane.md)
+// Related Concept: [07_Intersection_Line_and_Plane](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/05_Geometry/07_Intersection_Line_and_Plane.md)
 export module geometry_intersection_line_and_plane;
 
 import std;

@@ -3,7 +3,7 @@
 A C++23 linear algebra library for computer graphics, built with C++20 modules — vectors,
 matrices, transforms and the geometry predicates a renderer needs. Every module implements one
 concept worked out by hand first; the derivations live in
-[computer-graphics-notes](https://github.com/alessandrogpz/computer-graphics-notes), and each
+[linear-algebra-notes](https://github.com/alessandrogpz/linear-algebra-notes), and each
 `.cppm` opens with a link to the note it came from.
 
 It is written to be read as much as used. Nothing is a wrapper over a vendor library.
@@ -71,6 +71,8 @@ Full rules in [Code Conventions](docs/CodeConventions.md).
 
 ## The theory
 
-The mathematics is derived in the notes rather than here. Linear algebra is indexed in
-[01_Linear_Algebra](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/README.md),
-with the exercises that go with it.
+The mathematics is derived in the notes rather than here:
+[linear-algebra-notes](https://github.com/alessandrogpz/linear-algebra-notes) indexes every
+concept note with the exercises that go with it, and
+[computer-graphics-notes](https://github.com/alessandrogpz/computer-graphics-notes) is the
+wider knowledge base those notes sit in.

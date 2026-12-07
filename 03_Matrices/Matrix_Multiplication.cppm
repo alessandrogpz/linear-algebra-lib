@@ -1,4 +1,4 @@
-// Related Concept: [02_Matrix_Multiplication](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/02_Matrix_Multiplication.md)
+// Related Concept: [02_Matrix_Multiplication](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/03_Matrices/02_Matrix_Multiplication.md)
 export module matrices_multiplication;
 
 import std;

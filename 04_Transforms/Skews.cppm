@@ -1,4 +1,4 @@
-// Related Concept: [05_Skews](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/05_Skews.md)
+// Related Concept: [05_Skews](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/04_Transforms/05_Skews.md)
 export module transforms_skews;
 
 import std;

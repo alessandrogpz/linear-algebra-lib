@@ -1,4 +1,4 @@
-// Related Concept: [01_Basics](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/01_Basics.md)
+// Related Concept: [01_Basics](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/03_Matrices/01_Basics.md)
 export module matrices_basics;
 
 import std;
