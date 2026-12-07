@@ -3,14 +3,16 @@
 ## Build
 
 ```bash
-cmake -S 90_Code -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
-cmake --build build
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
+cmake --build build -j 1
 ctest --test-dir build --output-on-failure
 ```
 
 > [!IMPORTANT]
 > The **Ninja generator is required** — C++ modules need dyndep to discover compile order, and
-> Unix Makefiles cannot provide it. **GCC 15 or newer** is required as well.
+> Unix Makefiles cannot provide it. **GCC 16 or newer** and **CMake 4.5 or newer** are
+> required as well, for `import std;`. Build serially — GCC 16 races against itself compiling
+> `import std;` and dies with an internal compiler error under `-j`.
 
 Full instructions in [Build and Test the Code](../00_Documentation/how-to/BuildAndTest.md);
 toolchain details in [Build Requirements](../00_Documentation/references/BuildRequirements.md).
@@ -42,8 +44,9 @@ toolchain details in [Build Requirements](../00_Documentation/references/BuildRe
 ## Conventions
 
 Module names are `<topic>_<name>`, lowercase — `geometry_intersection_two_planes`. Each
-`.cppm` opens with a `// Related Concept:` link back to its note, and `#include` goes in the
-global module fragment. **Never `import std;`.**
+`.cppm` opens with a `// Related Concept:` link back to its note, then `import std;` ahead of
+the project's own imports. There is no global module fragment and no `#include` outside the
+tests, which still take `<gtest/gtest.h>` by header.
 
 A new module is registered in two places: [engine_notes.cppm](engine_notes.cppm) and the
 `target_sources` list in [CMakeLists.txt](CMakeLists.txt).

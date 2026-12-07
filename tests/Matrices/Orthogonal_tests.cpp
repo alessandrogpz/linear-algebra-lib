@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
-#include <cmath>
-#include <numbers>
+
+import std;
 import matrices_basics;
 import matrices_orthogonal;
 

@@ -1,9 +1,7 @@
 // Related Concept: [04_Matrix_Inversion](../../01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/04_Matrix_Inversion.md)
-module;
-
-#include <cstddef>
-
 export module matrices_inversion;
+
+import std;
 
 import matrices_basics;
 import matrices_determinants;

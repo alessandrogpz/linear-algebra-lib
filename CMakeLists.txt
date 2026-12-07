@@ -1,10 +1,11 @@
-cmake_minimum_required(VERSION 3.28)
-set(CMAKE_SUPPRESS_DEVELOPER_WARNINGS ON CACHE INTERNAL "Suppress dev warnings" FORCE)
+cmake_minimum_required(VERSION 4.5)
 
 project(EngineNotes C CXX)
 
 set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
 # Define static library for linear algebra modules
 add_library(EngineNotesLib STATIC)

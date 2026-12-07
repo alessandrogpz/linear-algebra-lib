@@ -1,6 +1,4 @@
 // Related Concept: [03_Reflections](../../01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/03_Reflections.md)
-module;
-
 export module transforms_reflections;
 
 import vectors_basics;
@@ -35,7 +33,6 @@ export namespace transforms {
 
         return reflect * v;
     }
-
 
     [[nodiscard]]
     vectors::vector3 involution(const vectors::vector3 a, const vectors::vector3 v)

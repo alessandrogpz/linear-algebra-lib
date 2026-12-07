@@ -1,8 +1,6 @@
-module;
-
-#include <cmath>
-
 export module engine_util;
+
+import std;
 
 export namespace util {
 

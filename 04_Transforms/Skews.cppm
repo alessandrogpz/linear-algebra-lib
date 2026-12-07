@@ -1,10 +1,7 @@
 // Related Concept: [05_Skews](../../01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/05_Skews.md)
-module;
-
-#include <cmath>
-#include <numbers>
-
 export module transforms_skews;
+
+import std;
 
 import matrices_basics;
 import vectors_basics;

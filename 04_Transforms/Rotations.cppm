@@ -1,10 +1,7 @@
 // Related Concept: [02_Rotations](../../01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/02_Rotations.md)
-module;
-
-#include <cmath>
-#include <numbers>
-
 export module transforms_rotations;
+
+import std;
 
 import matrices_basics;
 import vectors_basics;

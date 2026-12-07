@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
-#include <cmath>
-#include <numbers>
+
+import std;
 import vectors_basics;
 import vectors_coordinate_systems;
 

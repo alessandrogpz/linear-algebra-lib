@@ -1,5 +1,6 @@
 #include <gtest/gtest.h>
-#include <cmath>
+
+import std;
 
 import geometry_lines_and_rays;
 import vectors_basics;

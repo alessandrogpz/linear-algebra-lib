@@ -1,6 +1,4 @@
 // Related Concept: [02_Normal_Vectors](../../01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/02_Normal_Vectors.md)
-module;
-
 export module geometry_normal_vectors;
 
 import matrices_basics;

@@ -1,9 +1,7 @@
 // Related Concept: [02_Matrix_Multiplication](../../01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/02_Matrix_Multiplication.md)
-module;
-
-#include <cstddef>
-
 export module matrices_multiplication;
+
+import std;
 
 import vectors_basics;
 import matrices_basics;

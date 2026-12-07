@@ -1,10 +1,7 @@
 // Related Concept: [10_Quaternions](../../01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/10_Quaternions.md)
-module;
-
-#include <cmath>
-#include <numbers>
-
 export module transforms_quaternions;
+
+import std;
 
 import vectors_basics;
 import engine_util;

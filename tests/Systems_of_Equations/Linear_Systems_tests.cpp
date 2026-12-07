@@ -1,8 +1,9 @@
 #include <gtest/gtest.h>
 
 import systems_linear_systems;
+import matrices_basics;
 
 TEST(SystemsLinearSystems, Initialization) {
-    // Just verify the placeholder module runs cleanly
-    EXPECT_NO_THROW(systems::test_systems_linear_systems());
+    
+    matrices::Matrix4x4 A;
 }

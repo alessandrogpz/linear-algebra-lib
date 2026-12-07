@@ -1,9 +1,7 @@
 // Related Concept: [03_Lines_and_Rays](../../01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/03_Lines_and_Rays.md)
-module;
-
-#include <cmath>
-
 export module geometry_lines_and_rays;
+
+import std;
 
 import vectors_basics;
 import vectors_dot_product;

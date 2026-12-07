@@ -1,9 +1,7 @@
 // Related Concept: [03_Determinants](../../01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/03_Determinants.md)
-module;
-
-#include <cstddef>
-
 export module matrices_determinants;
+
+import std;
 
 import matrices_basics;
 
@@ -34,6 +32,5 @@ export namespace matrices {
 
         return m[0, 0] * c00 - m[0, 1] * c01 + m[0, 2] * c02 - m[0, 3] * c03;
     }
-
 
 }

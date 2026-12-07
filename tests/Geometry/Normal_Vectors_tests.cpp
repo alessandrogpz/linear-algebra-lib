@@ -1,5 +1,6 @@
 #include <gtest/gtest.h>
-#include <cmath>
+
+import std;
 
 import geometry_normal_vectors;
 import matrices_basics;
