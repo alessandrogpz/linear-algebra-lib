@@ -1,0 +1,45 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build and test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # `import std;` needs GCC 16, the first release shipping bits/std.cc, the
+      # standard library's own module source. 13 cannot scan module dependencies
+      # at all and 14 corrupts its module cache, so there is no older fallback.
+      # Ninja is required regardless — Makefiles have no dyndep support.
+      - name: Install GCC 16 and Ninja
+        run: |
+          sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+          sudo apt-get update
+          sudo apt-get install -y g++-16 ninja-build
+          g++-16 --version
+
+      # Runner images lag, so install a current CMake rather than trusting
+      # whatever is preinstalled.
+      - name: Ensure CMake 4.5+
+        run: |
+          pipx install --force cmake
+          cmake --version
+
+      - name: Configure
+        run: >
+          cmake -B build -G Ninja
+          -DCMAKE_BUILD_TYPE=Debug
+          -DCMAKE_CXX_COMPILER=g++-16
+
+      # GCC 16 races against itself compiling `import std;` and ICEs under -j.
+      - name: Build
+        run: cmake --build build -j 1
+
+      - name: Test
+        run: ctest --test-dir build --output-on-failure

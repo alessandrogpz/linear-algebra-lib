@@ -1,0 +1,16 @@
+# CMake / CLion
+build/
+cmake-build-*/
+.idea/
+.cache/
+
+# GCC module cache
+gcm.cache/
+
+# Editors
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
