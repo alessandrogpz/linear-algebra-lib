@@ -1,4 +1,4 @@
-// Related Concept: [01_Triangle_Meshes](../../01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/01_Triangle_Meshes.md)
+// Related Concept: [01_Triangle_Meshes](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/01_Triangle_Meshes.md)
 export module geometry_triangle_meshes;
 
 import std;

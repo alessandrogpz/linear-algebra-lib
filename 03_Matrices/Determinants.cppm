@@ -1,4 +1,4 @@
-// Related Concept: [03_Determinants](../../01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/03_Determinants.md)
+// Related Concept: [03_Determinants](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/03_Matrices/03_Determinants.md)
 export module matrices_determinants;
 
 import std;

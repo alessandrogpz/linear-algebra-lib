@@ -1,4 +1,4 @@
-// Related Concept: [02_Rotations](../../01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/02_Rotations.md)
+// Related Concept: [02_Rotations](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/04_Transforms/02_Rotations.md)
 export module transforms_rotations;
 
 import std;

@@ -1,4 +1,4 @@
-// Related Concept: [05_Distance_Point_and_Plane](../../01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/05_Distance_Point_and_Plane.md)
+// Related Concept: [05_Distance_Point_and_Plane](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/05_Geometry/05_Distance_Point_and_Plane.md)
 export module geometry_distance_point_and_plane;
 
 import std;

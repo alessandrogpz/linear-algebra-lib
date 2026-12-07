@@ -1,4 +1,4 @@
-// Related Concept: [05_Scalar_Triple_Product](../../01_Mathematics/01_Linear_Algebra/Concepts/02_Vectors/05_Scalar_Triple_Product.md)
+// Related Concept: [05_Scalar_Triple_Product](https://github.com/alessandrogpz/computer-graphics-notes/blob/main/01_Mathematics/01_Linear_Algebra/Concepts/02_Vectors/05_Scalar_Triple_Product.md)
 export module vectors_scalar_triple_product;
 
 import vectors_basics;
