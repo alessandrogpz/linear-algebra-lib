@@ -64,3 +64,9 @@ A new module is registered in two places: [engine_notes.cppm](engine_notes.cppm)
 `target_sources` list in [CMakeLists.txt](CMakeLists.txt).
 
 Full rules in [Code Conventions](docs/CodeConventions.md).
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
