@@ -1,7 +1,7 @@
-export module transforms_scales;
+export module numera.transforms.scales;
 
-import matrices_basics;
-import vectors_basics;
+import numera.matrices.basics;
+import numera.vectors.basics;
 
 export namespace numera::transforms {
 

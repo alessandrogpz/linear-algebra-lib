@@ -1,9 +1,9 @@
-export module vectors_dot_product;
+export module numera.vectors.dot_product;
 
 import std;
 
-import vectors_basics;
-import numera_util;
+import numera.vectors.basics;
+import numera.util;
 
 export namespace numera::vectors {
 

@@ -15,11 +15,11 @@ C++23, with C++20 modules and `import std;` — see [The standard library](#the-
 One module per concept. A module interface unit (`.cppm`) has this shape:
 
 ```cpp
-export module geometry_planes;
+export module numera.geometry.planes;
 
 import std;
 
-import numera_util;
+import numera.util;
 
 export namespace numera::geometry {
     ...
@@ -30,7 +30,7 @@ export namespace numera::geometry {
 | :--- | :--- |
 | First line | `export module <name>;` |
 | Standard library | `import std;`, first among the imports |
-| Module name | `<topic>_<name>`, lowercase — `geometry_planes`, `vectors_dot_product` |
+| Module name | `numera.<topic>.<name>`, lowercase — `numera.geometry.planes`, `numera.vectors.dot_product` |
 | Module imports | After `export module`, never inside the fragment |
 | Namespace | `numera::<topic>` — `systems`, `vectors`, `matrices`, `transforms`, `geometry` |
 
@@ -43,11 +43,11 @@ standard library as a module, so there is no header table to keep in step with t
 no question of which header a facility lives in.
 
 ```cpp
-export module geometry_planes;
+export module numera.geometry.planes;
 
 import std;
 
-import vectors_basics;
+import numera.vectors.basics;
 ```
 
 It goes **first among the imports**, before the project's own modules, and there is no global
@@ -71,7 +71,7 @@ shipping `bits/std.cc`, the standard library's own module source. See
 
 ## Shared utilities
 
-`00_Utils/util.cppm` exports module `numera_util`, namespace `numera::util`. Float comparison
+`00_Utils/util.cppm` exports module `numera.util`, namespace `numera::util`. Float comparison
 lives there:
 
 ```cpp

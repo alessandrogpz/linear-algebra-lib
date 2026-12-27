@@ -1,8 +1,8 @@
-export module vectors_projection;
+export module numera.vectors.projection;
 
-import vectors_basics;
-import vectors_dot_product;
-import numera_util;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
+import numera.util;
 
 
 export namespace numera::vectors {

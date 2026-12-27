@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 
-import vectors_basics;
-import transforms_quaternions;
+import numera.vectors.basics;
+import numera.transforms.quaternions;
 
 using namespace numera;
 

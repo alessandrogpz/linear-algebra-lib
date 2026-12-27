@@ -1,4 +1,4 @@
-export module geometry_reflection_through_plane;
+export module numera.geometry.reflection_through_plane;
 
 import std;
 

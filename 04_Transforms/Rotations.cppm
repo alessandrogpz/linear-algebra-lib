@@ -1,11 +1,11 @@
-export module transforms_rotations;
+export module numera.transforms.rotations;
 
 import std;
 
-import matrices_basics;
-import vectors_basics;
-import vectors_projection;
-import vectors_cross_product;
+import numera.matrices.basics;
+import numera.vectors.basics;
+import numera.vectors.projection;
+import numera.vectors.cross_product;
 
 export namespace numera::transforms {
 

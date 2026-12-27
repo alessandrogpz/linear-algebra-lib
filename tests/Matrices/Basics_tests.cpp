@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 
-import matrices_basics;
+import numera.matrices.basics;
 
 using namespace numera;
 

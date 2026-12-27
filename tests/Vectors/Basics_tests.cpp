@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 
-import vectors_basics;
-import matrices_basics;
+import numera.vectors.basics;
+import numera.matrices.basics;
 
 using namespace numera;
 

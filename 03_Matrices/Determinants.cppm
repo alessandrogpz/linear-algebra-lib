@@ -1,8 +1,8 @@
-export module matrices_determinants;
+export module numera.matrices.determinants;
 
 import std;
 
-import matrices_basics;
+import numera.matrices.basics;
 
 export namespace numera::matrices {
 

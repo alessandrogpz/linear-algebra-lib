@@ -1,11 +1,11 @@
-export module matrices_orthogonal;
+export module numera.matrices.orthogonal;
 
 import std;
 
-import matrices_basics;
-import vectors_basics;
-import vectors_dot_product;
-import numera_util;
+import numera.matrices.basics;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
+import numera.util;
 
 export namespace numera::matrices {
 

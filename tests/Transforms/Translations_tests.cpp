@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 
-import vectors_basics;
-import matrices_basics;
-import transforms_translations;
+import numera.vectors.basics;
+import numera.matrices.basics;
+import numera.transforms.translations;
 
 using namespace numera;
 

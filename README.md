@@ -55,10 +55,10 @@ both are replaced together when the module is written.
 
 ## Conventions
 
-Module names are `<topic>_<name>`, lowercase — `geometry_intersection_two_planes`. Everything
-is exported under `numera::<topic>`. Each `.cppm`
-opens with its `export module` line, then `import std;` ahead of the project's own imports.
-There is no global module fragment and no `#include` outside the tests, which take
+Module names are `numera.<topic>.<name>`, lowercase — `numera.geometry.intersection_two_planes`.
+Everything is exported under the `numera::<topic>` namespace, and `import numera;` brings in the
+whole library. Each `.cppm` opens with its `export module` line, then `import std;` ahead of the
+project's own imports. There is no global module fragment and no `#include` outside the tests, which take
 `<gtest/gtest.h>` by header.
 
 A new module is registered in two places: [numera.cppm](numera.cppm) and the

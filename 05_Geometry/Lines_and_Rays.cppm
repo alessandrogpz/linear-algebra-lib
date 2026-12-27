@@ -1,11 +1,11 @@
-export module geometry_lines_and_rays;
+export module numera.geometry.lines_and_rays;
 
 import std;
 
-import vectors_basics;
-import vectors_dot_product;
-import vectors_cross_product;
-import numera_util;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
+import numera.vectors.cross_product;
+import numera.util;
 
 export namespace numera::geometry {
 

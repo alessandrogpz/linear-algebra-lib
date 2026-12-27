@@ -1,6 +1,6 @@
-export module vectors_cross_product;
+export module numera.vectors.cross_product;
 
-import vectors_basics;
+import numera.vectors.basics;
 
 export namespace numera::vectors {
 

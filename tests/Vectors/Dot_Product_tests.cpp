@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 
 import std;
-import vectors_basics;
-import vectors_dot_product;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
 
 using namespace numera;
 

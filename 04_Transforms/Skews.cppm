@@ -1,9 +1,9 @@
-export module transforms_skews;
+export module numera.transforms.skews;
 
 import std;
 
-import matrices_basics;
-import vectors_basics;
+import numera.matrices.basics;
+import numera.vectors.basics;
 
 export namespace numera::transforms
 {

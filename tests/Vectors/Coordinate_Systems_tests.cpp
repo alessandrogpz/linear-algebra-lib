@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 
 import std;
-import vectors_basics;
-import vectors_coordinate_systems;
+import numera.vectors.basics;
+import numera.vectors.coordinate_systems;
 
 using namespace numera;
 

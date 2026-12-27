@@ -2,8 +2,8 @@
 
 import std;
 
-import geometry_lines_and_rays;
-import vectors_basics;
+import numera.geometry.lines_and_rays;
+import numera.vectors.basics;
 
 using namespace numera;
 

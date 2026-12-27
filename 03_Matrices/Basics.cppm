@@ -1,4 +1,4 @@
-export module matrices_basics;
+export module numera.matrices.basics;
 
 import std;
 

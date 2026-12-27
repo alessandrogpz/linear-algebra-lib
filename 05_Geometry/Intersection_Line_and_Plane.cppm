@@ -1,4 +1,4 @@
-export module geometry_intersection_line_and_plane;
+export module numera.geometry.intersection_line_and_plane;
 
 import std;
 

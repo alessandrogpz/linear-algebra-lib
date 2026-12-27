@@ -1,4 +1,4 @@
-export module geometry_transforming_planes;
+export module numera.geometry.transforming_planes;
 
 import std;
 

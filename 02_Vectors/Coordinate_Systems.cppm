@@ -1,10 +1,10 @@
-export module vectors_coordinate_systems;
+export module numera.vectors.coordinate_systems;
 
 import std;
 
-import vectors_basics;
-import vectors_cross_product;
-import numera_util;
+import numera.vectors.basics;
+import numera.vectors.cross_product;
+import numera.util;
 
 export namespace numera::vectors {
 

@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 
-import vectors_basics;
-import vectors_cross_product;
-import vectors_scalar_triple_product;
+import numera.vectors.basics;
+import numera.vectors.cross_product;
+import numera.vectors.scalar_triple_product;
 
 using namespace numera;
 

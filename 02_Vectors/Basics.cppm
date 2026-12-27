@@ -1,9 +1,9 @@
-export module vectors_basics;
+export module numera.vectors.basics;
 
 import std;
 
-import matrices_basics;
-import numera_util;
+import numera.matrices.basics;
+import numera.util;
 
 export namespace numera::vectors {
 

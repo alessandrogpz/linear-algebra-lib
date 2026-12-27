@@ -1,4 +1,4 @@
-export module geometry_planes;
+export module numera.geometry.planes;
 
 import std;
 

@@ -1,7 +1,7 @@
-export module matrices_projection;
+export module numera.matrices.projection;
 
-import vectors_basics;
-import matrices_basics;
+import numera.vectors.basics;
+import numera.matrices.basics;
 
 export namespace numera::matrices {
 

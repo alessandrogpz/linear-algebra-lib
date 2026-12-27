@@ -1,4 +1,4 @@
-export module geometry_distance_point_and_plane;
+export module numera.geometry.distance_point_and_plane;
 
 import std;
 

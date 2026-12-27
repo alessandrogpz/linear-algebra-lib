@@ -1,4 +1,4 @@
-export module systems_linear_systems;
+export module numera.systems.linear_systems;
 
 import std;
 

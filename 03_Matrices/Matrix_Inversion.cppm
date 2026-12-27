@@ -1,10 +1,10 @@
-export module matrices_inversion;
+export module numera.matrices.inversion;
 
 import std;
 
-import matrices_basics;
-import matrices_determinants;
-import numera_util;
+import numera.matrices.basics;
+import numera.matrices.determinants;
+import numera.util;
 
 export namespace numera::matrices {
 

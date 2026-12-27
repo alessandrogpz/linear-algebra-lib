@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 
-import geometry_triangle_meshes;
+import numera.geometry.triangle_meshes;
 
 using namespace numera;
 

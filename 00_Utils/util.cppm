@@ -1,4 +1,4 @@
-export module numera_util;
+export module numera.util;
 
 import std;
 

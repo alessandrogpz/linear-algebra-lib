@@ -1,10 +1,10 @@
-export module matrices_multiplication;
+export module numera.matrices.multiplication;
 
 import std;
 
-import vectors_basics;
-import matrices_basics;
-import vectors_dot_product;
+import numera.vectors.basics;
+import numera.matrices.basics;
+import numera.vectors.dot_product;
 
 export namespace numera::matrices {
 

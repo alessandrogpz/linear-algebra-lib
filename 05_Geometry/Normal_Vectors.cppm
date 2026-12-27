@@ -1,10 +1,10 @@
-export module geometry_normal_vectors;
+export module numera.geometry.normal_vectors;
 
-import matrices_basics;
-import vectors_basics;
-import matrices_inversion;
-import matrices_determinants;
-import vectors_cross_product;
+import numera.matrices.basics;
+import numera.vectors.basics;
+import numera.matrices.inversion;
+import numera.matrices.determinants;
+import numera.vectors.cross_product;
 
 export namespace numera::geometry {
 

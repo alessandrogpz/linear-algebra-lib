@@ -1,9 +1,9 @@
 #include <gtest/gtest.h>
 
-import matrices_basics;
-import matrices_projection;
-import vectors_basics;
-import vectors_dot_product;
+import numera.matrices.basics;
+import numera.matrices.projection;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
 
 using namespace numera;
 

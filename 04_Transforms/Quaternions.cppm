@@ -1,9 +1,9 @@
-export module transforms_quaternions;
+export module numera.transforms.quaternions;
 
 import std;
 
-import vectors_basics;
-import numera_util;
+import numera.vectors.basics;
+import numera.util;
 
 export namespace numera::transforms {
     struct alignas(16) Quaternion

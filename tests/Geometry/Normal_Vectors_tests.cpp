@@ -2,10 +2,10 @@
 
 import std;
 
-import geometry_normal_vectors;
-import matrices_basics;
-import vectors_basics;
-import vectors_dot_product;
+import numera.geometry.normal_vectors;
+import numera.matrices.basics;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
 
 using namespace numera;
 

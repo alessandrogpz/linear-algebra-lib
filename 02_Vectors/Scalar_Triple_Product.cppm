@@ -1,8 +1,8 @@
-export module vectors_scalar_triple_product;
+export module numera.vectors.scalar_triple_product;
 
-import vectors_basics;
-import vectors_dot_product;
-import vectors_cross_product;
+import numera.vectors.basics;
+import numera.vectors.dot_product;
+import numera.vectors.cross_product;
 
 export namespace numera::vectors {
 

@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 
 import std;
-import matrices_basics;
-import matrices_orthogonal;
+import numera.matrices.basics;
+import numera.matrices.orthogonal;
 
 using namespace numera;
 

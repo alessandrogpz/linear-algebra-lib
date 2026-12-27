@@ -1,4 +1,4 @@
-export module geometry_triangle_meshes;
+export module numera.geometry.triangle_meshes;
 
 import std;
 
