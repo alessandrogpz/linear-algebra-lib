@@ -4,6 +4,8 @@ import vectors_basics;
 import vectors_cross_product;
 import vectors_scalar_triple_product;
 
+using namespace numera;
+
 TEST(VectorsCrossProduct, CrossProductAxes) {
     vectors::vector3 x(1.0, 0.0, 0.0);
     vectors::vector3 y(0.0, 1.0, 0.0);

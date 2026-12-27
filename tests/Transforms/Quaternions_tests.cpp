@@ -3,6 +3,8 @@
 import vectors_basics;
 import transforms_quaternions;
 
+using namespace numera;
+
 TEST(TransformsQuaternions, QuaternionBasics) {
     transforms::Quaternion q1(1.0, 2.0, 3.0, 4.0);
     EXPECT_FLOAT_EQ(q1.w, 1.0);

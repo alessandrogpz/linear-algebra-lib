@@ -3,9 +3,9 @@ export module vectors_basics;
 import std;
 
 import matrices_basics;
-import engine_util;
+import numera_util;
 
-export namespace vectors {
+export namespace numera::vectors {
 
     struct alignas(16) vector3
     {

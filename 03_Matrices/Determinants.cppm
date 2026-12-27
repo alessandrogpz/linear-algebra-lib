@@ -4,7 +4,7 @@ import std;
 
 import matrices_basics;
 
-export namespace matrices {
+export namespace numera::matrices {
 
     [[nodiscard]]
     float subDeterminant3x3(const Matrix4x4& m,

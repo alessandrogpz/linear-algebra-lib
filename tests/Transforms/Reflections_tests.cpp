@@ -3,6 +3,8 @@
 import vectors_basics;
 import transforms_reflections;
 
+using namespace numera;
+
 TEST(TransformsReflections, PlaneReflection) {
     vectors::vector3 v(2.0, -1.0, 3.0);
     vectors::vector3 normal(0.0, 0.0, 1.0); // Z normal

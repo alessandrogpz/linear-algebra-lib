@@ -2,6 +2,8 @@
 
 import matrices_basics;
 
+using namespace numera;
+
 TEST(MatricesBasics, DefaultConstructorIsZero) {
     matrices::Matrix4x4 m;
     for (int r = 0; r < 4; ++r) {

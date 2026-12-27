@@ -4,9 +4,9 @@ import std;
 
 import vectors_basics;
 import vectors_cross_product;
-import engine_util;
+import numera_util;
 
-export namespace vectors {
+export namespace numera::vectors {
 
     enum class Handedness
     {

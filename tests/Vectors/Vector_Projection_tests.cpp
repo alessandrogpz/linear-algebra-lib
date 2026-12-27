@@ -3,6 +3,8 @@
 import vectors_basics;
 import vectors_projection;
 
+using namespace numera;
+
 TEST(VectorProjection, ProjectionAxes) {
     vectors::vector3 v(3.0, 4.0, 5.0);
     vectors::vector3 axis(1.0, 0.0, 0.0); // X-axis

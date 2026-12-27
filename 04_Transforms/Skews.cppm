@@ -5,7 +5,7 @@ import std;
 import matrices_basics;
 import vectors_basics;
 
-export namespace transforms
+export namespace numera::transforms
 {
 
     [[nodiscard]]

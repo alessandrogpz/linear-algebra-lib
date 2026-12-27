@@ -4,9 +4,9 @@ import std;
 
 import matrices_basics;
 import matrices_determinants;
-import engine_util;
+import numera_util;
 
-export namespace matrices {
+export namespace numera::matrices {
 
     [[nodiscard]]
     Matrix4x4 inverse(const Matrix4x4& m)

@@ -5,9 +5,9 @@ import std;
 import vectors_basics;
 import vectors_dot_product;
 import vectors_cross_product;
-import engine_util;
+import numera_util;
 
-export namespace geometry {
+export namespace numera::geometry {
 
     // Shortest distance from the point q to the line L(t) = p + t v.
     [[nodiscard]]

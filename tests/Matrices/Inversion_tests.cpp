@@ -4,6 +4,8 @@ import matrices_basics;
 import matrices_multiplication;
 import matrices_inversion;
 
+using namespace numera;
+
 TEST(MatricesInversion, IdentityInverse) {
     matrices::Matrix4x4 i = matrices::Matrix4x4::identity();
     matrices::Matrix4x4 inv = matrices::inverse(i);

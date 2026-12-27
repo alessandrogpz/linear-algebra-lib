@@ -3,6 +3,8 @@
 import vectors_basics;
 import transforms_skews;
 
+using namespace numera;
+
 TEST(TransformsSkews, StandardSkew) {
     vectors::vector3 v(2.0, 3.0, 5.0);
     vectors::vector3 dir(1.0, 0.0, 0.0);   // along X-axis

@@ -5,6 +5,8 @@ import matrices_projection;
 import vectors_basics;
 import vectors_dot_product;
 
+using namespace numera;
+
 TEST(MatricesProjection, ProjectionOntoAxisKeepsParallelComponent) {
     // Projecting onto the X axis keeps x and discards y and z.
     matrices::Matrix4x4 P = matrices::projMatrix(vectors::vector3(3.0f, 0.0f, 0.0f));

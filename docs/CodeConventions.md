@@ -19,9 +19,9 @@ export module geometry_planes;
 
 import std;
 
-import engine_util;
+import numera_util;
 
-export namespace geometry {
+export namespace numera::geometry {
     ...
 }
 ```
@@ -32,7 +32,7 @@ export namespace geometry {
 | Standard library | `import std;`, first among the imports |
 | Module name | `<topic>_<name>`, lowercase — `geometry_planes`, `vectors_dot_product` |
 | Module imports | After `export module`, never inside the fragment |
-| Namespace | Per topic — `systems`, `vectors`, `matrices`, `transforms`, `geometry` |
+| Namespace | `numera::<topic>` — `systems`, `vectors`, `matrices`, `transforms`, `geometry` |
 
 ---
 
@@ -71,14 +71,14 @@ shipping `bits/std.cc`, the standard library's own module source. See
 
 ## Shared utilities
 
-`00_Utils/util.cppm` exports module `engine_util`, namespace `util`. Float comparison
+`00_Utils/util.cppm` exports module `numera_util`, namespace `numera::util`. Float comparison
 lives there:
 
 ```cpp
-util::floatEqual(a, b)            // never a == b on floating point
+numera::util::floatEqual(a, b)    // never a == b on floating point
 ```
 
-`engine_notes.cppm` is the umbrella module and re-exports every sub-module. A new module is
+`numera.cppm` is the umbrella module and re-exports every sub-module. A new module is
 added to it and to `target_sources` in `CMakeLists.txt`.
 
 ---

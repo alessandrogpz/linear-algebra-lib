@@ -4,6 +4,8 @@ import std;
 import vectors_basics;
 import vectors_coordinate_systems;
 
+using namespace numera;
+
 TEST(CoordinateSystems, HandednessConversion) {
     vectors::vector3 v(1.0, 2.0, 3.0);
     vectors::vector3 lh = vectors::convertHandedness(v);

@@ -5,9 +5,9 @@ import std;
 import matrices_basics;
 import vectors_basics;
 import vectors_dot_product;
-import engine_util;
+import numera_util;
 
-export namespace matrices {
+export namespace numera::matrices {
 
     [[nodiscard]]
     bool isOrthogonal(const matrices::Matrix4x4 &m)

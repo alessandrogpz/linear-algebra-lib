@@ -5,6 +5,8 @@ import std;
 import geometry_lines_and_rays;
 import vectors_basics;
 
+using namespace numera;
+
 // --- distancePointLine -----------------------------------------------------
 
 TEST(GeometryLinesAndRays, PointOffTheXAxis) {

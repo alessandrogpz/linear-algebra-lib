@@ -3,6 +3,8 @@
 import matrices_basics;
 import matrices_determinants;
 
+using namespace numera;
+
 TEST(MatricesDeterminants, IdentityDeterminant) {
     matrices::Matrix4x4 i = matrices::Matrix4x4::identity();
     EXPECT_FLOAT_EQ(matrices::determinant(i), 1.0);

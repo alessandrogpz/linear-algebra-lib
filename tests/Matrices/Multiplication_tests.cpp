@@ -3,6 +3,8 @@
 import matrices_basics;
 import matrices_multiplication;
 
+using namespace numera;
+
 TEST(MatricesMultiplication, IdentityMultiplication) {
     matrices::Matrix4x4 m;
     m[0, 0] = 1.0; m[0, 1] = 2.0; m[0, 2] = 3.0; m[0, 3] = 4.0;

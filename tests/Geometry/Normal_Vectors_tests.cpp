@@ -7,6 +7,8 @@ import matrices_basics;
 import vectors_basics;
 import vectors_dot_product;
 
+using namespace numera;
+
 TEST(GeometryNormalVectors, FaceNormalOfTriangleInXYPlane) {
     // Counter-clockwise seen from +z, so the normal points along +z.
     const vectors::vector3 n = geometry::faceNormal({0, 0, 0}, {1, 0, 0}, {0, 1, 0});

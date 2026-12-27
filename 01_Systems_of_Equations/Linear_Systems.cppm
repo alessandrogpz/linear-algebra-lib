@@ -2,7 +2,7 @@ export module systems_linear_systems;
 
 import std;
 
-export namespace systems {
+export namespace numera::systems {
     void test_systems_linear_systems() {
         
     }

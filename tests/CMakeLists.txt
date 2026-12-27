@@ -2,7 +2,7 @@
 include(GoogleTest)
 
 # Define test executable containing all unit test files
-add_executable(EngineNotesTests
+add_executable(numera_tests
         Systems_of_Equations/Linear_Systems_tests.cpp
         Vectors/Basics_tests.cpp
         Vectors/Coordinate_Systems_tests.cpp
@@ -27,21 +27,21 @@ add_executable(EngineNotesTests
 )
 
 # Set standards and modules
-target_compile_features(EngineNotesTests PRIVATE cxx_std_23)
+target_compile_features(numera_tests PRIVATE cxx_std_23)
 
 # Compiler options
 if(MSVC)
-    target_compile_options(EngineNotesTests PRIVATE /W4)
+    target_compile_options(numera_tests PRIVATE /W4)
 else()
-    target_compile_options(EngineNotesTests PRIVATE -Wall -Wextra -Wpedantic -mavx)
+    target_compile_options(numera_tests PRIVATE -Wall -Wextra -Wpedantic -mavx)
 endif()
 
 # Link with our C++ module library and GoogleTest
-target_link_libraries(EngineNotesTests
+target_link_libraries(numera_tests
     PRIVATE
-        EngineNotesLib
+        numera
         GTest::gtest_main
 )
 
 # Discover tests automatically
-gtest_discover_tests(EngineNotesTests)
+gtest_discover_tests(numera_tests)

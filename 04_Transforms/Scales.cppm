@@ -3,7 +3,7 @@ export module transforms_scales;
 import matrices_basics;
 import vectors_basics;
 
-export namespace transforms {
+export namespace numera::transforms {
 
     [[nodiscard]]
     vectors::vector3 scaleUniform (const vectors::vector3 v, const float s)

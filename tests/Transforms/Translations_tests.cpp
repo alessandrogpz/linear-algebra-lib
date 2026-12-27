@@ -4,6 +4,8 @@ import vectors_basics;
 import matrices_basics;
 import transforms_translations;
 
+using namespace numera;
+
 TEST(TransformsTranslations, TranslationMatrixElements) {
     vectors::vector3 t(5.0, -2.0, 7.5);
     matrices::Matrix4x4 m = transforms::translationMatrix(t);

@@ -3,6 +3,8 @@
 import vectors_basics;
 import transforms_rotations;
 
+using namespace numera;
+
 TEST(TransformsRotations, RotationX) {
     vectors::vector3 v(0.0, 1.0, 0.0);
     // Rotate 90 degrees about X -> sweeps Y to Z

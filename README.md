@@ -1,4 +1,4 @@
-# Linear Algebra
+# numera
 
 A C++23 linear algebra library for scientific computing and computer graphics, built with
 C++20 modules — vectors, matrices, transforms and geometry predicates. Every module implements
@@ -32,7 +32,7 @@ Toolchain details in [Build Requirements](docs/BuildRequirements.md).
 
 | File | Contents |
 | :--- | :--- |
-| [engine_notes.cppm](engine_notes.cppm) | Umbrella module re-exporting every sub-module |
+| [numera.cppm](numera.cppm) | Umbrella module re-exporting every sub-module |
 | [main.cpp](main.cpp) | Scratch entry point for trying a module by hand |
 | [CMakeLists.txt](CMakeLists.txt) | Library target and the `FILE_SET CXX_MODULES` list |
 | [tests/CMakeLists.txt](tests/CMakeLists.txt) | GoogleTest, one file per module |
@@ -41,7 +41,7 @@ Toolchain details in [Build Requirements](docs/BuildRequirements.md).
 
 | Topic | Modules |
 | :--- | :--- |
-| `00_Utils` | [util](00_Utils/util.cppm) — `util::floatEqual`, never compare floats with `==` |
+| `00_Utils` | [util](00_Utils/util.cppm) — `numera::util::floatEqual`, never compare floats with `==` |
 | `01_Systems_of_Equations` | [Linear_Systems](01_Systems_of_Equations/Linear_Systems.cppm) |
 | `02_Vectors` | [Basics](02_Vectors/Basics.cppm) · [Dot_Product](02_Vectors/Dot_Product.cppm) · [Coordinate_Systems](02_Vectors/Coordinate_Systems.cppm) · [Cross_Product](02_Vectors/Cross_Product.cppm) · [Scalar_Triple_Product](02_Vectors/Scalar_Triple_Product.cppm) · [Vector_Projection](02_Vectors/Vector_Projection.cppm) |
 | `03_Matrices` | [Basics](03_Matrices/Basics.cppm) · [Matrix_Multiplication](03_Matrices/Matrix_Multiplication.cppm) · [Determinants](03_Matrices/Determinants.cppm) · [Matrix_Inversion](03_Matrices/Matrix_Inversion.cppm) · [Orthogonal_Matrices](03_Matrices/Orthogonal_Matrices.cppm) · [Projection_Matrices](03_Matrices/Projection_Matrices.cppm) |
@@ -55,12 +55,13 @@ both are replaced together when the module is written.
 
 ## Conventions
 
-Module names are `<topic>_<name>`, lowercase — `geometry_intersection_two_planes`. Each `.cppm`
+Module names are `<topic>_<name>`, lowercase — `geometry_intersection_two_planes`. Everything
+is exported under `numera::<topic>`. Each `.cppm`
 opens with its `export module` line, then `import std;` ahead of the project's own imports.
 There is no global module fragment and no `#include` outside the tests, which take
 `<gtest/gtest.h>` by header.
 
-A new module is registered in two places: [engine_notes.cppm](engine_notes.cppm) and the
+A new module is registered in two places: [numera.cppm](numera.cppm) and the
 `target_sources` list in [CMakeLists.txt](CMakeLists.txt).
 
 Full rules in [Code Conventions](docs/CodeConventions.md).

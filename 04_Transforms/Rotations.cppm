@@ -7,7 +7,7 @@ import vectors_basics;
 import vectors_projection;
 import vectors_cross_product;
 
-export namespace transforms {
+export namespace numera::transforms {
 
     [[nodiscard]]
     vectors::vector3 rotationX(const vectors::vector3 vec, const float degrees)

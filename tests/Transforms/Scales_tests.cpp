@@ -3,6 +3,8 @@
 import vectors_basics;
 import transforms_scales;
 
+using namespace numera;
+
 TEST(TransformsScales, UniformScale) {
     vectors::vector3 v(2.0, -3.0, 4.0);
     vectors::vector3 res = transforms::scaleUniform(v, 2.5);

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 4.5)
 
-project(EngineNotes C CXX)
+project(numera C CXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
@@ -8,13 +8,14 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 # Define static library for linear algebra modules
-add_library(EngineNotesLib STATIC)
+add_library(numera STATIC)
+add_library(numera::numera ALIAS numera)
 
 # Define target C++ module interface files (.cppm) on the library target
-target_sources(EngineNotesLib
+target_sources(numera
   PUBLIC
     FILE_SET CXX_MODULES FILES
-        "engine_notes.cppm"
+        "numera.cppm"
         "00_Utils/util.cppm"
         "01_Systems_of_Equations/Linear_Systems.cppm"
         "02_Vectors/Basics.cppm"
@@ -49,14 +50,14 @@ target_sources(EngineNotesLib
 
 # Set compile flags on the library target
 if(MSVC)
-    target_compile_options(EngineNotesLib PRIVATE /W4)
+    target_compile_options(numera PRIVATE /W4)
 else()
-    target_compile_options(EngineNotesLib PRIVATE -Wall -Wextra -Wpedantic -mavx)
+    target_compile_options(numera PRIVATE -Wall -Wextra -Wpedantic -mavx)
 endif()
 
 # Define main application executable linking to our library
-add_executable(EngineNotes main.cpp)
-target_link_libraries(EngineNotes PRIVATE EngineNotesLib)
+add_executable(numera_scratch main.cpp)
+target_link_libraries(numera_scratch PRIVATE numera)
 
 # Fetch GoogleTest
 include(FetchContent)

@@ -3,6 +3,8 @@
 import vectors_basics;
 import matrices_basics;
 
+using namespace numera;
+
 TEST(Vector3Basics, ConstructorsAndComponents) {
     vectors::vector3 v1;
     EXPECT_FLOAT_EQ(v1.x, 0.0);

@@ -4,6 +4,8 @@ import std;
 import vectors_basics;
 import vectors_dot_product;
 
+using namespace numera;
+
 TEST(VectorsDotProduct, DotProduct3D) {
     vectors::vector3 a(1.0, 2.0, 3.0);
     vectors::vector3 b(4.0, 5.0, 6.0);

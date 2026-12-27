@@ -4,6 +4,8 @@ import std;
 import matrices_basics;
 import matrices_orthogonal;
 
+using namespace numera;
+
 TEST(MatricesOrthogonal, IdentityIsOrthogonal) {
     matrices::Matrix4x4 i = matrices::Matrix4x4::identity();
     EXPECT_TRUE(matrices::isOrthogonal(i));

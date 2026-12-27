@@ -6,7 +6,7 @@ import vectors_basics;
 import matrices_basics;
 import vectors_dot_product;
 
-export namespace matrices {
+export namespace numera::matrices {
 
     [[nodiscard]]
     Matrix4x4 matrixMultiplication4x4(const Matrix4x4& a, const Matrix4x4& b)

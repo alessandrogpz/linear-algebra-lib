@@ -3,9 +3,9 @@ export module vectors_dot_product;
 import std;
 
 import vectors_basics;
-import engine_util;
+import numera_util;
 
-export namespace vectors {
+export namespace numera::vectors {
 
     [[nodiscard]]
     float dot(const vector3 a, const vector3 b) {

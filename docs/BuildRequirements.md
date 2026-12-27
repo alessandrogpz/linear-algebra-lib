@@ -65,9 +65,9 @@ a new name — this one reproduces on GCC 16 with a clean build directory.
 
 | Target | What it is |
 | :--- | :--- |
-| `EngineNotesLib` | Static library; every `.cppm` module |
-| `EngineNotes` | Executable entry point (`main.cpp`) |
-| `EngineNotesTests` | GoogleTest suite |
+| `numera` | Static library; every `.cppm` module |
+| `numera_scratch` | Executable entry point (`main.cpp`) |
+| `numera_tests` | GoogleTest suite |
 
 ### If configuration fails
 
@@ -90,4 +90,4 @@ Applied by CMake:
 | Flag | Why |
 | :--- | :--- |
 | `-std=c++23` | Strict, not `gnu++23` — `CMAKE_CXX_EXTENSIONS` is off |
-| `-Wall -Wextra -Wpedantic -mavx` | Set on `EngineNotesLib` (`/W4` on MSVC). Warnings are fixed, never suppressed |
+| `-Wall -Wextra -Wpedantic -mavx` | Set on `numera` (`/W4` on MSVC). Warnings are fixed, never suppressed |

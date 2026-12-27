@@ -3,7 +3,7 @@ export module matrices_projection;
 import vectors_basics;
 import matrices_basics;
 
-export namespace matrices {
+export namespace numera::matrices {
 
     [[nodiscard]]
     Matrix4x4 projMatrix(const vectors::vector3 b)

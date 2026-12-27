@@ -1,8 +1,8 @@
-export module engine_util;
+export module numera_util;
 
 import std;
 
-export namespace util {
+export namespace numera::util {
 
     constexpr float EPSILON = 1e-5f;
 

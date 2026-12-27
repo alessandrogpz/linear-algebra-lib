@@ -2,7 +2,7 @@ export module matrices_basics;
 
 import std;
 
-export namespace matrices {
+export namespace numera::matrices {
     struct Matrix4x4
     {
         float data[16];

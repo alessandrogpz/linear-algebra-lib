@@ -6,7 +6,7 @@ import matrices_inversion;
 import matrices_determinants;
 import vectors_cross_product;
 
-export namespace geometry {
+export namespace numera::geometry {
 
     // Face normal of the triangle P0 P1 P2. Winding order decides the
     // direction: swapping any two vertices negates the result, because the

@@ -2,7 +2,7 @@ export module vectors_cross_product;
 
 import vectors_basics;
 
-export namespace vectors {
+export namespace numera::vectors {
 
     [[nodiscard]]
     vector3 crossProd (const vector3 a, const vector3 b) {

@@ -3,7 +3,7 @@ export module transforms_reflections;
 import vectors_basics;
 import matrices_basics;
 
-export namespace transforms {
+export namespace numera::transforms {
     [[nodiscard]]
     vectors::vector3 reflection(const vectors::vector3 a, const vectors::vector3 v)
     {
