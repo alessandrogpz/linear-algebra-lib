@@ -1,4 +1,3 @@
-// Related Concept: [03_Coordinate_Systems](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/02_Vectors/03_Coordinate_Systems.md)
 export module vectors_coordinate_systems;
 
 import std;

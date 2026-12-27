@@ -1,4 +1,3 @@
-// Related Concept: [03_Determinants](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/03_Matrices/03_Determinants.md)
 export module matrices_determinants;
 
 import std;

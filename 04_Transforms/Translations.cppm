@@ -1,4 +1,3 @@
-// Related Concept: [06_Translations](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/04_Transforms/06_Translations.md)
 export module transforms_translations;
 
 import std;

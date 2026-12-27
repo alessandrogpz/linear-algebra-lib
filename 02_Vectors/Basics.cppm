@@ -1,4 +1,3 @@
-// Related Concept: [01_Basics](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/02_Vectors/01_Basics.md)
 export module vectors_basics;
 
 import std;

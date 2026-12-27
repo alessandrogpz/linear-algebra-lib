@@ -1,10 +1,8 @@
 # Linear Algebra
 
-A C++23 linear algebra library for computer graphics, built with C++20 modules — vectors,
-matrices, transforms and the geometry predicates a renderer needs. Every module implements one
-concept worked out by hand first; the derivations live in
-[linear-algebra-notes](https://github.com/alessandrogpz/linear-algebra-notes), and each
-`.cppm` opens with a link to the note it came from.
+A C++23 linear algebra library for scientific computing and computer graphics, built with
+C++20 modules — vectors, matrices, transforms and geometry predicates. Every module implements
+one concept, written from scratch.
 
 It is written to be read as much as used. Nothing is a wrapper over a vendor library.
 
@@ -58,21 +56,11 @@ both are replaced together when the module is written.
 ## Conventions
 
 Module names are `<topic>_<name>`, lowercase — `geometry_intersection_two_planes`. Each `.cppm`
-opens with a `// Related Concept:` link to its note, then `import std;` ahead of the project's
-own imports. There is no global module fragment and no `#include` outside the tests, which take
+opens with its `export module` line, then `import std;` ahead of the project's own imports.
+There is no global module fragment and no `#include` outside the tests, which take
 `<gtest/gtest.h>` by header.
 
 A new module is registered in two places: [engine_notes.cppm](engine_notes.cppm) and the
 `target_sources` list in [CMakeLists.txt](CMakeLists.txt).
 
 Full rules in [Code Conventions](docs/CodeConventions.md).
-
----
-
-## The theory
-
-The mathematics is derived in the notes rather than here:
-[linear-algebra-notes](https://github.com/alessandrogpz/linear-algebra-notes) indexes every
-concept note with the exercises that go with it, and
-[computer-graphics-notes](https://github.com/alessandrogpz/computer-graphics-notes) is the
-wider knowledge base those notes sit in.

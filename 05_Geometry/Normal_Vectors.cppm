@@ -1,4 +1,3 @@
-// Related Concept: [02_Normal_Vectors](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/05_Geometry/02_Normal_Vectors.md)
 export module geometry_normal_vectors;
 
 import matrices_basics;

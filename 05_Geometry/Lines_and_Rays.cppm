@@ -1,4 +1,3 @@
-// Related Concept: [03_Lines_and_Rays](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/05_Geometry/03_Lines_and_Rays.md)
 export module geometry_lines_and_rays;
 
 import std;

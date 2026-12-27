@@ -1,4 +1,3 @@
-// Related Concept: [06_Projection_Matrices](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/03_Matrices/06_Projection_Matrices.md)
 export module matrices_projection;
 
 import vectors_basics;

@@ -12,10 +12,9 @@ C++23, with C++20 modules and `import std;` — see [The standard library](#the-
 
 ## Module structure
 
-One module per concept note. A module interface unit (`.cppm`) has this shape:
+One module per concept. A module interface unit (`.cppm`) has this shape:
 
 ```cpp
-// Related Concept: [04_Planes](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/05_Geometry/04_Planes.md)
 export module geometry_planes;
 
 import std;
@@ -29,17 +28,11 @@ export namespace geometry {
 
 | Element | Rule |
 | :--- | :--- |
-| First line | `// Related Concept:` with an absolute link to the note |
+| First line | `export module <name>;` |
 | Standard library | `import std;`, first among the imports |
 | Module name | `<topic>_<name>`, lowercase — `geometry_planes`, `vectors_dot_product` |
 | Module imports | After `export module`, never inside the fragment |
 | Namespace | Per topic — `systems`, `vectors`, `matrices`, `transforms`, `geometry` |
-
-`00_Utils/util.cppm` is the one exception to the first rule: it is a shared utility rather than
-the implementation of a concept, so there is no note for it to link.
-
-The notes live in a separate repository, so the link is an absolute URL. A relative path
-between repositories resolves in neither GitHub nor Obsidian.
 
 ---
 

@@ -29,13 +29,6 @@ placeholders too, and become real tests once the module is implemented.
 
 ---
 
-## Elsewhere
-
-The notes these modules implement, and their outstanding solution derivations, are tracked in
-[linear-algebra-notes](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/TODO.md).
-
----
-
 ## Conventions
 
 * Add the entry when the placeholder is created, not later.

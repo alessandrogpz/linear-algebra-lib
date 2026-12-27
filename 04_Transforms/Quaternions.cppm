@@ -1,4 +1,3 @@
-// Related Concept: [10_Quaternions](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/04_Transforms/10_Quaternions.md)
 export module transforms_quaternions;
 
 import std;

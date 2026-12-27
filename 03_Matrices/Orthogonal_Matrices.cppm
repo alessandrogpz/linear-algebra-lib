@@ -1,4 +1,3 @@
-// Related Concept: [05_Orthogonal_Matrices](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/03_Matrices/05_Orthogonal_Matrices.md)
 export module matrices_orthogonal;
 
 import std;

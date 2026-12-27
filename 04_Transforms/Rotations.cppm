@@ -1,4 +1,3 @@
-// Related Concept: [02_Rotations](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/04_Transforms/02_Rotations.md)
 export module transforms_rotations;
 
 import std;

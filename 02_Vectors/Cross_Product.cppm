@@ -1,4 +1,3 @@
-// Related Concept: [04_Cross_Product](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/02_Vectors/04_Cross_Product.md)
 export module vectors_cross_product;
 
 import vectors_basics;

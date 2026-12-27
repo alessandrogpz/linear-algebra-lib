@@ -1,4 +1,3 @@
-// Related Concept: [03_Reflections](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/04_Transforms/03_Reflections.md)
 export module transforms_reflections;
 
 import vectors_basics;

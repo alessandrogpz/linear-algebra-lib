@@ -1,4 +1,3 @@
-// Related Concept: [02_Dot_Product](https://github.com/alessandrogpz/linear-algebra-notes/blob/main/Concepts/02_Vectors/02_Dot_Product.md)
 export module vectors_dot_product;
 
 import std;
